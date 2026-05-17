@@ -1,0 +1,13 @@
+streamlit
+google-genai>=1.0.0
+langchain
+langchain-core
+langchain-google-vertexai
+langgraph
+langgraph-checkpoint-sqlite>=3.0.0
+mcp
+chromadb
+python-dotenv
+fpdf
+nest_asyncio
+aiosqlite

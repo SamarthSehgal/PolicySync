@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+agent_state.db
+agent_state.db-journal
+chroma_storage/
+output_drafts/
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+test_*.py
+.streamlit/
+.vscode/
